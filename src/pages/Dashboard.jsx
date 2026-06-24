@@ -7,19 +7,25 @@ function Dashboard() {
 
       <div className="cards">
         <DashboardCard
-          title="Users"
-          value="120"
+         icon="👥"
+         title="Users"
+         value="120"
+         color="#2563eb"
         />
 
         <DashboardCard
-          title="Orders"
-          value="55"
-        />
+        icon="📦"
+        title="Orders"
+        value="55"
+        color="#16a34a"
+       />
 
         <DashboardCard
-          title="Revenue"
-          value="₹5000"
-        />
+         icon="💰"
+         title="Revenue"
+         value="₹5000"
+         color="#f59e0b"
+       />
       </div>
     </div>
   );
