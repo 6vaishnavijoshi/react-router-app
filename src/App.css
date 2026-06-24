@@ -1,16 +1,35 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
+  background: #f4f4f4;
 }
 
 nav {
-  background: #007bff;
-  padding: 15px;
+  background: #1e293b;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  margin-right: 20px;
   font-size: 18px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #334155;
+}
+
+.active {
+  background: #2563eb;
+}
+
+.page {
+  text-align: center;
+  margin-top: 50px;
 }

@@ -1,9 +1,10 @@
 import "./App.css";
+
 import {
   BrowserRouter,
   Routes,
   Route,
-  Link,
+  NavLink,
 } from "react-router-dom";
 
 import Home from "./pages/Home";
@@ -14,15 +15,42 @@ import Dashboard from "./pages/Dashboard";
 function App() {
   return (
     <BrowserRouter>
-
       <nav>
-        <Link to="/">Home</Link>
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            isActive ? "active" : ""
+          }
+        >
+          Home
+        </NavLink>
 
-        <Link to="/about">About</Link>
+        <NavLink
+          to="/about"
+          className={({ isActive }) =>
+            isActive ? "active" : ""
+          }
+        >
+          About
+        </NavLink>
 
-        <Link to="/contact">Contact</Link>
+        <NavLink
+          to="/contact"
+          className={({ isActive }) =>
+            isActive ? "active" : ""
+          }
+        >
+          Contact
+        </NavLink>
 
-        <Link to="/dashboard">Dashboard</Link>
+        <NavLink
+          to="/dashboard"
+          className={({ isActive }) =>
+            isActive ? "active" : ""
+          }
+        >
+          Dashboard
+        </NavLink>
       </nav>
 
       <Routes>
@@ -46,10 +74,8 @@ function App() {
           element={<Dashboard />}
         />
       </Routes>
-
     </BrowserRouter>
   );
 }
 
 export default App;
-
